@@ -1,0 +1,30 @@
+{
+  "config": {
+    "DATASET": "ieee",
+    "TEMPORAL_SPLIT": "True",
+    "TEST_FRACTION": "0.2",
+    "N_FEATURES": "10",
+    "PAULI_BASES": "('Z', 'X', 'Y')",
+    "INCLUDE_ZZ": "False",
+    "ENCODING_REPS": "2",
+    "BAND_FRACTION": "0.05",
+    "BAND_MODE": "quantile",
+    "N_BAND_TRAIN": "250",
+    "N_BAND_TEST": "250",
+    "SHOTS": "2048",
+    "BACKEND": "local_sim",
+    "AWS_REGION": "us-east-1",
+    "IBM_BACKEND_NAME": "None",
+    "MAX_SPEND_USD": "25.0",
+    "CONFIRM_HARDWARE": "True",
+    "KERNEL_GAMMA": "None",
+    "SVM_C": "1.0",
+    "PSD_CLIP": "True",
+    "N_BOOTSTRAP": "1000",
+    "N_PERMUTATION": "1000"
+  },
+  "seeds": [
+    42
+  ],
+  "config_hash": "eec535d6b93db4ed"
+}

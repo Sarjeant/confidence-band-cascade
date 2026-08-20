@@ -1,0 +1,20 @@
+{
+  "device_1": "ibm_kingston",
+  "device_2": "ibm_fez",
+  "n_circuits": 100,
+  "shots": 2048,
+  "transpiled_depth": [
+    39,
+    40
+  ],
+  "two_qubit_gates": [
+    18,
+    18
+  ],
+  "logical_two_qubit_gates": 18,
+  "allocation_minutes_used": 7.7,
+  "allocation_total": 160,
+  "band_AUPRC_50samples": 0.0589,
+  "encoding": "fixed RY-RZ + linear CNOT, depth 2, UNTRAINED",
+  "note": "phi agreement run, not a performance measurement"
+}

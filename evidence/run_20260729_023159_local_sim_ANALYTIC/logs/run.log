@@ -1,0 +1,26 @@
+[02:31:59] run started — backend=local_sim
+[02:32:00] json -> environment.json
+[02:32:00] json -> config.json
+[02:35:35] json -> qaoa_feature_selection.json
+[02:36:00] json -> gpu_ising_comparator.json
+[03:34:46] json -> value_weighted_kta.json
+[03:34:46] figure -> 10_value_weighted_kta.png
+[03:38:38] figure -> 01_error_concentration.png
+[03:38:38] figure -> 02_pr_roc_curves.png
+[03:38:38] figure -> 03_operational_impact.png
+[03:38:38] table -> operational_metrics.csv (4 rows)
+[03:38:39] figure -> 04_kernel_structure.png
+[03:38:39] array -> kernel_train_psd.npy (500, 500)
+[03:38:39] figure -> 05_controls.png
+[03:38:39] table -> controls_comparison.csv (4 rows)
+[03:38:39] figure -> 06_sensitivity_and_shap.png
+[03:38:39] table -> quantum_attribution.csv (30 rows)
+[03:38:39] table -> classical_attribution.csv (429 rows)
+[03:39:31] json -> device_local_sim.json
+[03:39:31] array -> phi_train.npy (500, 30)
+[03:39:31] array -> phi_test.npy (250, 30)
+[03:39:32] table -> predictions_full_population.csv (88581 rows)
+[03:39:32] table -> metrics_mandated.csv (2 rows)
+[03:39:32] json -> sample_declaration.json
+[03:39:32] json -> index.json
+[03:39:32] packaged -> run_20260729_023159_local_sim.zip (3.73 MB)

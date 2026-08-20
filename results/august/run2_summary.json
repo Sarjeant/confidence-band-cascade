@@ -1,0 +1,60 @@
+{
+  "run": "run2_20260802_155829",
+  "features": [
+    "C13",
+    "V73",
+    "addr2",
+    "C2",
+    "V40",
+    "V147",
+    "V220",
+    "id_21",
+    "V117",
+    "D4"
+  ],
+  "selection_method": "D_wrapper",
+  "band": {
+    "train_fraud": 0.05116,
+    "val_fraud": 0.07428,
+    "test_fraud": 0.0701,
+    "thresholds": [
+      0.4457,
+      0.597
+    ],
+    "operating": 0.5113
+  },
+  "H1": {
+    "fp_in_band": 0.364,
+    "fn_in_band": 0.147,
+    "concentration_x": 7.3
+  },
+  "selection_ablation": {
+    "D_wrapper": 0.1915,
+    "A_global_MI": 0.1256,
+    "C_shap_band": 0.1179,
+    "B_band_MI": 0.0741,
+    "ceiling_429": 0.1193
+  },
+  "band_auprc": {
+    "Original classical": 0.10752687895621353,
+    "Cascade control": 0.08675625614093735,
+    "Classical RBF": 0.11024187636536201,
+    "Projected quantum": 0.12623234030607808
+  },
+  "kernel": {
+    "gamma": 29.834106570389,
+    "offdiag_sd": 0.4531048186706382,
+    "psd_negmass": 7.170863322127332e-11
+  },
+  "samples": {
+    "train": 2000,
+    "val": 1000,
+    "test": 1000,
+    "frauds": [
+      102,
+      74,
+      70
+    ],
+    "coverage": 0.216
+  }
+}

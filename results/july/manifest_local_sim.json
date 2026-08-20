@@ -1,0 +1,189 @@
+{
+  "challenge": "HSBC \u2014 Quantum-Enhanced Credit Card Fraud Detection",
+  "dataset": "IEEE-CIS",
+  "is_synthetic": false,
+  "split": "TEMPORAL 70/15/15 (leakage-free: encodings fitted on train only)",
+  "backend": "local_sim",
+  "resolved_arns": {},
+  "config": {
+    "DATASET": "ieee",
+    "TEMPORAL_SPLIT": "True",
+    "TEST_FRACTION": "0.2",
+    "N_FEATURES": "10",
+    "PAULI_BASES": "('Z', 'X', 'Y')",
+    "INCLUDE_ZZ": "False",
+    "ENCODING_REPS": "2",
+    "BAND_FRACTION": "0.05",
+    "BAND_MODE": "quantile",
+    "N_BAND_TRAIN": "500",
+    "N_BAND_TEST": "250",
+    "SHOTS": "2048",
+    "BACKEND": "local_sim",
+    "AWS_REGION": "us-east-1",
+    "IBM_BACKEND_NAME": "None",
+    "MAX_SPEND_USD": "25.0",
+    "CONFIRM_HARDWARE": "True",
+    "KERNEL_GAMMA": "None",
+    "SVM_C": "1.0",
+    "PSD_CLIP": "True",
+    "N_BOOTSTRAP": "1000",
+    "N_PERMUTATION": "1000"
+  },
+  "sample_declaration": {
+    "quantum_train_samples": 500,
+    "quantum_val_samples": 250,
+    "quantum_test_samples": 250,
+    "total_quantum_samples": 1000,
+    "band_size_test": 4591,
+    "pilot_coverage_of_band": 0.05445436724025267,
+    "scope": "quantum-evaluated PILOT SUBSET of the ambiguous band",
+    "sampling": "stratified, fraud/non-fraud ratio preserved",
+    "train_fraud_rate": 0.044,
+    "test_fraud_rate": 0.068
+  },
+  "fraud_counts": {
+    "quantum_train_fraud": 22,
+    "quantum_val_fraud": 17,
+    "quantum_test_fraud": 17
+  },
+  "selected_features": [
+    "card1",
+    "card2",
+    "C4",
+    "V187",
+    "V198",
+    "V243",
+    "V245",
+    "V257",
+    "id_02",
+    "id_19"
+  ],
+  "n_observables": 30,
+  "circuits_per_sample": 3,
+  "total_circuits": 3000,
+  "gamma": 0.7045080206299809,
+  "psd_correction": {
+    "n_negative": 0,
+    "negative_mass": 0.0
+  },
+  "active_encoding": "vw_base",
+  "noninferiority_margin_auprc": 0.02,
+  "frozen_thresholds": {
+    "0.6": {
+      "baseline": "0.6379767",
+      "cascade": "0.6379767"
+    },
+    "0.7": {
+      "baseline": "0.5113168",
+      "cascade": "0.5079293"
+    },
+    "0.8": {
+      "baseline": "0.36397588",
+      "cascade": "0.36397588"
+    },
+    "0.9": {
+      "baseline": "0.22154427",
+      "cascade": "0.22154427"
+    }
+  },
+  "cost_scenarios_rho": {
+    "low_friction": 44.1,
+    "base": 14.700000000000001,
+    "high_friction": 4.41
+  },
+  "cost_scenarios_delta": {
+    "low_friction": 0.1,
+    "base": 0.3,
+    "high_friction": 1.0
+  },
+  "baseline_metrics": {
+    "label": "XGBoost baseline",
+    "AUC_ROC": 0.8972440886242816,
+    "AUPRC": 0.5160233784670507,
+    "F1": 0.3583885594698291,
+    "Precision": 0.24508050089445438,
+    "Recall": 0.6665585468699319,
+    "TN": 79168.0,
+    "FP": 6330.0,
+    "FN": 1028.0,
+    "TP": 2055.0,
+    "threshold": 0.5113167762756348
+  },
+  "cascade_metrics": {
+    "label": "Quantum cascade (pilot)",
+    "AUC_ROC": 0.8972554680248632,
+    "AUPRC": 0.5160537269135503,
+    "F1": 0.3600246110573965,
+    "Precision": 0.24692548830479866,
+    "Recall": 0.6642880311385014,
+    "TN": 79252.0,
+    "FP": 6246.0,
+    "FN": 1035.0,
+    "TP": 2048.0,
+    "threshold": 0.5113167762756348
+  },
+  "operational_metrics": [
+    {
+      "target_recall": 0.6,
+      "achieved_recall_baseline": 0.578657152124554,
+      "achieved_recall_cascade": 0.578657152124554,
+      "false_positive_alerts_baseline": 3399,
+      "false_positive_alerts_cascade": 3399,
+      "fp_alert_reduction_pct": 0.0,
+      "false_decline_proxy_reduction_pct": 0.0,
+      "false_decline_assumption": "all flagged transactions auto-declined",
+      "alerts_baseline": 5183,
+      "alerts_cascade": 5183,
+      "alert_volume_reduction_pct": 0.0
+    },
+    {
+      "target_recall": 0.7,
+      "achieved_recall_baseline": 0.6665585468699319,
+      "achieved_recall_cascade": 0.6665585468699319,
+      "false_positive_alerts_baseline": 6330,
+      "false_positive_alerts_cascade": 6376,
+      "fp_alert_reduction_pct": -0.7266982622432859,
+      "false_decline_proxy_reduction_pct": -0.7266982622432859,
+      "false_decline_assumption": "all flagged transactions auto-declined",
+      "alerts_baseline": 8385,
+      "alerts_cascade": 8431,
+      "alert_volume_reduction_pct": -0.5485986881335718
+    },
+    {
+      "target_recall": 0.8,
+      "achieved_recall_baseline": 0.7735971456373663,
+      "achieved_recall_cascade": 0.7735971456373663,
+      "false_positive_alerts_baseline": 12220,
+      "false_positive_alerts_cascade": 12220,
+      "fp_alert_reduction_pct": 0.0,
+      "false_decline_proxy_reduction_pct": 0.0,
+      "false_decline_assumption": "all flagged transactions auto-declined",
+      "alerts_baseline": 14605,
+      "alerts_cascade": 14605,
+      "alert_volume_reduction_pct": 0.0
+    },
+    {
+      "target_recall": 0.9,
+      "achieved_recall_baseline": 0.8783652286733701,
+      "achieved_recall_cascade": 0.8783652286733701,
+      "false_positive_alerts_baseline": 23986,
+      "false_positive_alerts_cascade": 23986,
+      "fp_alert_reduction_pct": 0.0,
+      "false_decline_proxy_reduction_pct": 0.0,
+      "false_decline_assumption": "all flagged transactions auto-declined",
+      "alerts_baseline": 26694,
+      "alerts_cascade": 26694,
+      "alert_volume_reduction_pct": 0.0
+    }
+  ],
+  "band_thresholds": [
+    0.4383790194988251,
+    0.5841469764709473
+  ],
+  "cost_estimate": {
+    "backend": "local_sim",
+    "tasks": 3000,
+    "est_usd": 0.0,
+    "note": "Simulator or local \u2014 negligible/metered separately."
+  }
+}

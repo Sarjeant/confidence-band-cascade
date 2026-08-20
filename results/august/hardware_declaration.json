@@ -1,0 +1,24 @@
+{
+  "encoding": "fixed RY-RZ + linear CNOT, depth 2, UNTRAINED",
+  "features": [
+    "C13",
+    "V73",
+    "addr2",
+    "C2",
+    "V40",
+    "V147",
+    "V220",
+    "id_21",
+    "V117",
+    "D4"
+  ],
+  "gamma": 29.834106570389,
+  "backends": [
+    "local_sim",
+    "ibm_aer",
+    "ibm_heron",
+    "braket_sv1"
+  ],
+  "tn1_status": "RETIRED \u2014 Braket console 31 Jul 2026",
+  "spend_usd": 4.5
+}

@@ -1,0 +1,58 @@
+{
+  "local_sim": {
+    "band_AUPRC": 0.06490979086901483,
+    "offdiag_mean": 0.1931923099517118,
+    "offdiag_sd": 0.22229130595351754,
+    "psd_negmass": 0.0,
+    "backend": "local_sim",
+    "shots": 2048,
+    "group": "sim_2048",
+    "n_train": 200,
+    "n_test": 200,
+    "wall_seconds": 6.4,
+    "encoding": "fixed_RY-RZ_linearCNOT"
+  },
+  "ibm_aer": {
+    "band_AUPRC": 0.0627608514436943,
+    "offdiag_mean": 0.1928439307185951,
+    "offdiag_sd": 0.2207493662713848,
+    "psd_negmass": 0.0,
+    "backend": "ibm_aer",
+    "shots": 2048,
+    "group": "sim_2048",
+    "n_train": 200,
+    "n_test": 200,
+    "wall_seconds": 150.2,
+    "encoding": "fixed_RY-RZ_linearCNOT"
+  },
+  "ibm_heron": {
+    "band_AUPRC": 0.05888149790588815,
+    "offdiag_mean": 0.1324057309614858,
+    "offdiag_sd": 0.17085707178604598,
+    "psd_negmass": 0.0,
+    "backend": "ibm_heron",
+    "shots": 2048,
+    "group": "sim_2048",
+    "n_train": 50,
+    "n_test": 50,
+    "wall_seconds": 462.5,
+    "device_name": "ibm_kingston",
+    "transpiled_depth": 39,
+    "two_qubit_gates": 18,
+    "encoding": "fixed_RY-RZ_linearCNOT",
+    "allocation_minutes_used": 7.7
+  },
+  "braket_sv1": {
+    "band_AUPRC": 0.06129301738470471,
+    "offdiag_mean": 0.2013073715282374,
+    "offdiag_sd": 0.22819312708512995,
+    "psd_negmass": 0.0,
+    "backend": "braket_sv1",
+    "shots": 2048,
+    "group": "sim_2048",
+    "n_train": 200,
+    "n_test": 200,
+    "wall_seconds": 2419.1,
+    "encoding": "fixed_RY-RZ_linearCNOT"
+  }
+}

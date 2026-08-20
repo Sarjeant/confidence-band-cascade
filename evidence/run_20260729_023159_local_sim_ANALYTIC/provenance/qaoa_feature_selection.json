@@ -1,0 +1,20 @@
+{
+  "backend": "local_sim",
+  "angle_optimiser_device": "default.qubit",
+  "n_candidates": 12,
+  "k": 10,
+  "layers": 3,
+  "shots": 4096,
+  "H_initial": 11.141288143305315,
+  "H_final": -14.950596260878331,
+  "optimise_seconds": 21.49857234954834,
+  "sample_seconds": 0.09573030471801758,
+  "unique_bitstrings": 1397,
+  "feasible_shots": 1617,
+  "feasible_fraction": 0.394775390625,
+  "qaoa_energy": -0.3435984158771265,
+  "optimal_energy": -0.3435984158771265,
+  "relative_optimality_gap": 0.0,
+  "exact_optimum_hit": true,
+  "best_solution_frequency": 0.007568359375
+}

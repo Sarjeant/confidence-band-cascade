@@ -1,0 +1,11 @@
+{
+  "method": "GPU-parallel simulated annealing (no replica exchange)",
+  "backend": "CPU (NumPy)",
+  "n_variables": 429,
+  "k": 10,
+  "replicas": 512,
+  "sweeps": 3000,
+  "energy": -3.0148364047601084,
+  "seconds": 11.356935739517212,
+  "feasible_replicas": 347
+}

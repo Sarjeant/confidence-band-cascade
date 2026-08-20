@@ -1,0 +1,5 @@
+target_recall,achieved_recall_baseline,achieved_recall_cascade,false_positive_alerts_baseline,false_positive_alerts_cascade,fp_alert_reduction_pct,false_decline_proxy_reduction_pct,false_decline_assumption,alerts_baseline,alerts_cascade,alert_volume_reduction_pct
+0.6,0.578657152124554,0.578657152124554,3399,3399,0.0,0.0,all flagged transactions auto-declined,5183,5183,0.0
+0.7,0.6665585468699319,0.6665585468699319,6330,6376,-0.7266982622432859,-0.7266982622432859,all flagged transactions auto-declined,8385,8431,-0.5485986881335718
+0.8,0.7735971456373663,0.7735971456373663,12220,12220,0.0,0.0,all flagged transactions auto-declined,14605,14605,0.0
+0.9,0.8783652286733701,0.8783652286733701,23986,23986,0.0,0.0,all flagged transactions auto-declined,26694,26694,0.0

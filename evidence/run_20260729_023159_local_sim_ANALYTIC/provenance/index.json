@@ -1,0 +1,182 @@
+{
+  "figures": [
+    {
+      "file": "10_value_weighted_kta.png",
+      "caption": "Value-weighted vs standard kernel-target alignment: training curves and the AUPRC / economic-recall ablation."
+    },
+    {
+      "file": "01_error_concentration.png",
+      "caption": "H1, measured on VALIDATION at the operating threshold: share of volume vs share of errors inside the routing band, and band placement on the score distribution."
+    },
+    {
+      "file": "02_pr_roc_curves.png",
+      "caption": "Precision-recall and ROC, full held-out test set, baseline vs cascade."
+    },
+    {
+      "file": "03_operational_impact.png",
+      "caption": "False-positive alert and alert-volume reduction at fixed fraud recall \u2014 source of the proposal target ranges."
+    },
+    {
+      "file": "04_kernel_structure.png",
+      "caption": "Gram matrix, eigenvalue spectrum (PSD correction), and off-diagonal spread \u2014 the concentration diagnostic."
+    },
+    {
+      "file": "05_controls.png",
+      "caption": "Quantum kernel against both controls. Quantum must exceed the cascade control AND the classical RBF for the contribution to be real."
+    },
+    {
+      "file": "06_sensitivity_and_shap.png",
+      "caption": "Observable-level local sensitivity (quantum branch) alongside classical SHAP. The quantum panel is a derivative, not an additive decomposition."
+    }
+  ],
+  "data": [
+    {
+      "file": "operational_metrics.csv",
+      "caption": "Operational metrics at constant recall.",
+      "rows": 4,
+      "cols": [
+        "target_recall",
+        "achieved_recall_baseline",
+        "achieved_recall_cascade",
+        "false_positive_alerts_baseline",
+        "false_positive_alerts_cascade",
+        "fp_alert_reduction_pct",
+        "false_decline_proxy_reduction_pct",
+        "false_decline_assumption",
+        "alerts_baseline",
+        "alerts_cascade",
+        "alert_volume_reduction_pct"
+      ]
+    },
+    {
+      "file": "kernel_train_psd.npy",
+      "shape": [
+        500,
+        500
+      ]
+    },
+    {
+      "file": "controls_comparison.csv",
+      "caption": "Band-level AUPRC across controls.",
+      "rows": 4,
+      "cols": [
+        "model",
+        "band_AUPRC"
+      ]
+    },
+    {
+      "file": "quantum_attribution.csv",
+      "caption": "Attribution over projected observables.",
+      "rows": 30,
+      "cols": [
+        "observable",
+        "qubit",
+        "input_feature",
+        "mean_abs_sensitivity"
+      ]
+    },
+    {
+      "file": "classical_attribution.csv",
+      "caption": "SHAP attribution over classical features.",
+      "rows": 429,
+      "cols": [
+        "feature",
+        "mean_abs_shap"
+      ]
+    },
+    {
+      "file": "phi_train.npy",
+      "shape": [
+        500,
+        30
+      ]
+    },
+    {
+      "file": "phi_test.npy",
+      "shape": [
+        250,
+        30
+      ]
+    },
+    {
+      "file": "predictions_full_population.csv",
+      "caption": "Fraud probability, binary prediction and routing flag for every transaction.",
+      "rows": 88581,
+      "cols": [
+        "fraud_probability",
+        "binary_prediction",
+        "quantum_rescored",
+        "in_ambiguous_band",
+        "classical_score",
+        "y_true"
+      ]
+    },
+    {
+      "file": "metrics_mandated.csv",
+      "caption": "Challenge-mandated metrics, full held-out test set.",
+      "rows": 2,
+      "cols": [
+        "label",
+        "AUC_ROC",
+        "AUPRC",
+        "F1",
+        "Precision",
+        "Recall",
+        "TN",
+        "FP",
+        "FN",
+        "TP",
+        "threshold"
+      ]
+    }
+  ],
+  "provenance": [
+    {
+      "file": "environment.json"
+    },
+    {
+      "file": "config.json"
+    },
+    {
+      "file": "qaoa_feature_selection.json"
+    },
+    {
+      "file": "gpu_ising_comparator.json"
+    },
+    {
+      "file": "value_weighted_kta.json"
+    },
+    {
+      "file": "device_local_sim.json"
+    },
+    {
+      "file": "sample_declaration.json"
+    }
+  ],
+  "events": [
+    "[02:31:59] run started \u2014 backend=local_sim",
+    "[02:32:00] json -> environment.json",
+    "[02:32:00] json -> config.json",
+    "[02:35:35] json -> qaoa_feature_selection.json",
+    "[02:36:00] json -> gpu_ising_comparator.json",
+    "[03:34:46] json -> value_weighted_kta.json",
+    "[03:34:46] figure -> 10_value_weighted_kta.png",
+    "[03:38:38] figure -> 01_error_concentration.png",
+    "[03:38:38] figure -> 02_pr_roc_curves.png",
+    "[03:38:38] figure -> 03_operational_impact.png",
+    "[03:38:38] table -> operational_metrics.csv (4 rows)",
+    "[03:38:39] figure -> 04_kernel_structure.png",
+    "[03:38:39] array -> kernel_train_psd.npy (500, 500)",
+    "[03:38:39] figure -> 05_controls.png",
+    "[03:38:39] table -> controls_comparison.csv (4 rows)",
+    "[03:38:39] figure -> 06_sensitivity_and_shap.png",
+    "[03:38:39] table -> quantum_attribution.csv (30 rows)",
+    "[03:38:39] table -> classical_attribution.csv (429 rows)",
+    "[03:39:31] json -> device_local_sim.json",
+    "[03:39:31] array -> phi_train.npy (500, 30)",
+    "[03:39:31] array -> phi_test.npy (250, 30)",
+    "[03:39:32] table -> predictions_full_population.csv (88581 rows)",
+    "[03:39:32] table -> metrics_mandated.csv (2 rows)",
+    "[03:39:32] json -> sample_declaration.json"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "files": {
+    "cost_scenario_sweep.json": "b606d55e45b679fe",
+    "hardware_cross_platform_corrected.csv": "3ac204ec5fcb10a9",
+    "run2_summary.json": "f13879b1e6bdf480",
+    "selection_ablation.json": "7950db0eab2a6104",
+    "stats_band_inference.json": "d63a5e42f7a759d9"
+  }
+}

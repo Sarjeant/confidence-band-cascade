@@ -1,0 +1,14 @@
+{
+  "run": "run2_20260802_155829",
+  "type": "post-hoc consolidation",
+  "created_utc": "2026-08-20T02:03:46+00:00",
+  "statement": "Values transcribed verbatim from executed notebook outputs; no computation re-run. This folder closes the gap between notebook stdout and persisted evidence for statistics cited in the Phase 1 concept proposal.",
+  "sources": {
+    "august_inference": "notebook_run2__3_.ipynb cell 24 / SUN_notebook_run2_CLEAN__1_.ipynb cell 28",
+    "august_selection_ablation": "notebook_run2__3_.ipynb cell 19 / SUN_notebook_run2_CLEAN__1_.ipynb cell 18",
+    "july_cost_scenario_sweep": "GQAIC2026_HSBC_ProjectedKernelCascade_test.ipynb cell 46 (run_20260729_023159_local_sim)",
+    "hardware_csv_correction": "results/hardware_cross_platform.csv (ibm_heron phi_corr/phi_rmse were self-comparison placeholders)"
+  },
+  "verified_against_documents": "Trident_Quantum_-_Proposal_August_2026_v2 (+ Appendices), 19 Aug 2026",
+  "hardware_csv_note": "ibm_heron phi_corr/phi_rmse blanked: original values (1.0/0.0) were a self-comparison placeholder, not measured agreement against the local reference. Aer/SV1 agreement values (0.9987) are unchanged."
+}
